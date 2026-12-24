@@ -22,7 +22,7 @@ Find me through the social links on my profile, or on **Discord** (where I'm mos
 ### Personal fun facts (just skip if you don't care)
 - Cats over dogs
 - Winter over summer
-- 🚪 Really into liminal spaces and the Backrooms (the wiki version rather than Kane Parsons'), especially winter-themed ones
+- Really into liminal spaces and the Backrooms (the wiki version rather than Kane Parsons'), especially winter-themed ones
 - Hobbies: coding, gym, gaming and anime
 - Favorite anime: **Demon Slayer**
 - I also do Teakwondo (not professionally, just for training and funs), but I might leave it soon because of school and not much free time left.
